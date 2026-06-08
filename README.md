@@ -320,6 +320,59 @@ https://tally.so/r/J9oYMK
 
 The full app is where login-gated and higher-noise capabilities belong.
 
+## Enterprise Version
+
+Porcupine is the public, free, no-auth surface. The real enterprise version is intentionally broader, deeper, and private.
+
+The enterprise version is designed for authorized security work where the user can prove ownership, define scope, manage teams, and accept the operational responsibility of a more active scanner. It includes capabilities that do not belong in a public unauthenticated tool.
+
+Enterprise capabilities include:
+
+- Advanced attack-surface discovery
+- Directory and sensitive-file exposure checks
+- Admin, SSO, OAuth, and login-surface detection
+- Session and cookie security analysis
+- MFA signal analysis
+- Cloud exposure detection for AWS, Azure, and GCP assets
+- Public bucket and open-storage checks
+- DNS infrastructure intelligence
+- Dangling record and takeover-risk detection
+- API surface mapping
+- REST API authentication and rate-limit checks
+- GraphQL playground and introspection checks
+- Safe active validation canaries for defensive behavior
+- Batch and multi-target scans
+- Asset inventory
+- Scan history
+- Compliance mapping for OWASP, CIS, and NIST
+- White-label HTML and printable reports
+- AI-assisted executive summaries, prioritization, and remediation guidance
+- Risk-engine prioritization across assets, findings, and likely attack paths
+
+The enterprise version is kept private for safety and abuse-prevention reasons.
+
+Many enterprise features are still non-exploitative, but they are more active and more sensitive than Porcupine. For example, checking common admin paths, probing API endpoints, testing GraphQL introspection, validating CORS behavior, or detecting open cloud storage can create log entries, reveal operational details, or be misused when run against systems without permission.
+
+Keeping those features private allows the full app to enforce:
+
+- explicit user identity
+- authorized-use expectations
+- safer defaults
+- customer-specific scope boundaries
+- auditability
+- rate controls
+- abuse response
+- clearer separation between public education and professional security testing
+
+That boundary is the product philosophy:
+
+```text
+Porcupine is public because it is quiet.
+Enterprise is private because it is powerful.
+```
+
+If you need the enterprise version, use the contact form and describe the environment, ownership, and scanning goals.
+
 ## Safety Model
 
 Porcupine's safety model is based on three constraints:
@@ -331,4 +384,3 @@ Porcupine's safety model is based on three constraints:
 Every module should fit inside those constraints unless the project scope changes explicitly.
 
 If a proposed feature needs directory enumeration, API probing, active validation, authentication testing, cloud exposure probing, or AI remediation, it should not be added to Porcupine by default. It belongs in the full app.
-

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Porcupine Free Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Porcu<span>pine</span></div>
+    <div class="pill">Free · No Auth Required</div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <h1>Basic external security visibility.</h1>
+      <p>Run the free scanners that do not require login: headers, TLS, DNS, email security, technology detection, CVE matching, and JavaScript analysis.</p>
+    </section>
+
+    <section class="scan-panel">
+      <div class="input-row">
+        <input id="targetInput" type="url" placeholder="https://example.com" autocomplete="off">
+        <button id="scanBtn" onclick="runScan()">Scan</button>
+      </div>
+      <div class="module-grid">
+        <div><strong>HeaderScanner</strong><span>Security headers and response metadata</span></div>
+        <div><strong>TLSSScanner</strong><span>Certificate, chain, protocol, cipher</span></div>
+        <div><strong>DNSScanner</strong><span>A, AAAA, MX, NS, TXT, CNAME, SOA, CAA</span></div>
+        <div><strong>EmailScanner</strong><span>SPF, DMARC, DKIM, MX</span></div>
+        <div><strong>Tech Detection</strong><span>Frameworks, CMS, servers, libraries</span></div>
+        <div><strong>CVE Matching</strong><span>Local version-aware CVE hints</span></div>
+        <div><strong>JS Analysis</strong><span>Secrets, internal URLs, endpoints</span></div>
+      </div>
+    </section>
+
+    <div id="progress" class="progress">Scanning free modules...</div>
+    <section id="results" class="results"></section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Need the full app?</strong>
+      <span>Advanced discovery, validation, enterprise reports, AI remediation, and protected workflows are available by request.</span>
+    </div>
+    <a href="https://tally.so/r/J9oYMK" target="_blank" rel="noopener">Contact me with the form</a>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
